@@ -1,0 +1,2 @@
+// GLFW loads this resource by name for the window and taskbar.
+GLFW_ICON ICON "gavin_engine.ico"

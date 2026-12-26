@@ -1,0 +1,51 @@
+# Local builds and compiler output
+/build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.d
+
+# Studio preferences, project history and recovery copies
+/.studio/
+/imgui.ini
+/studio-recent.txt
+
+# Local game projects, imported audio, saves and standalone exports
+/cartridges/
+/audio/
+/saves/
+/exports/
+*.g3d
+*.sav
+
+# Steamworks SDK and local Steam testing files
+/third_party/steamworks_sdk*/
+steam_api.dll
+steam_api64.dll
+steam_appid.txt
+
+# Machine-specific settings and secrets
+/.vs/
+/.vscode/
+/.idea/
+*.user
+*.suo
+.env
+.env.*
+!.env.example
+
+# Temporary files, logs and crash dumps
+*.tmp
+*.log
+*.dmp
+*.stackdump
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
